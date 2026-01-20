@@ -1,0 +1,157 @@
+html{
+    height: 100%;
+}
+body{
+    min-height: 100%;
+    color: white;
+    /*Estas lineas corresponden a un gradiente.*/
+    background: #006ED5;
+    background: linear-gradient(60deg, rgba(0, 110, 213, 1) 0%, rgba(0, 0, 128, 1) 100%);
+}
+#montoTotal{
+    color: green;
+}
+.login-form{
+    max-width: 30vw;
+    margin-top: 0 auto;
+}
+.mainMenu{
+    padding: 20px;
+    max-width: 800px;
+}
+.tablaMenu{
+    max-width: 800px;
+    margin-top: 0 auto;
+}
+.barraNav{
+    max-width: 800px;
+    margin-top: 0 auto;
+}
+.bg-light{ /*Clase que corresponde al fondo de la navbar*/
+    background-color:#006ED5 !important;
+    border-bottom-left-radius: 40px !important;
+    border-bottom-right-radius: 40px !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 128, 0.6);
+}
+.nav-link{
+    color: white !important;
+    border-radius: 20px !important;
+}
+.nav-link:hover{
+    box-shadow: 0 8px 20px rgba(0, 0, 128, 0.6);
+    transform: translateY(-2px);
+    font-weight: bold;
+}
+
+.mainDeposito{
+    max-width: 500px;
+    margin-top: 0 auto;
+    padding-top: 20px;
+}
+.mainTransferencia{
+    max-width: 800px;
+    margin-top: 0 auto;
+    padding-top: 20px;
+}
+.input-transferencia{
+    padding-bottom: 10px;
+}
+.tablaRegistros h2{
+    margin-top: 50px;
+    padding: 20px;
+}
+
+/*Tablas*/
+.tablaDeposit,
+.tablaMenu, 
+.tablaTransferencias, 
+.tablaRegistros{
+    padding-top: 10px;
+    max-width: 800px;
+    margin-top: 0 auto;
+}
+
+.tablaDeposit th,
+.tablaMenu th,
+.tablaTransferencias th,
+.tablaRegistros th{
+    background-color: #006ED5;
+    color: white;
+}
+
+
+/*Los botones de todas las paginas*/
+.btn-principal{
+    background-color: #1E90FF;
+    width: auto;
+    height: 50px;
+    border-radius: 30px;
+}
+.btn-principal:hover{
+    background-color: #1f81e2;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.btn-secundario{
+    background-color: #C7D3D4;
+    border-radius: 30px;
+}
+.btn-secundario:hover{
+    background-color: #acb6b7;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.btn-transferencias{
+    height: 50px !important;
+}
+
+
+
+
+         
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*Las lineas a continuacion controlan el diseño del campo de autocompletar.*/
+.ui-menu
+{
+    position: relative;
+    list-style: none;
+    background-color: #a4d7ff;
+    border-bottom-right-radius: 18px;
+    border-bottom-left-radius: 18px;
+    z-index:10;
+    box-shadow: 5px 0px 8px rgba(0, 0, 128, 1);
+    width: 214px;
+    line-height: 150%;
+    font-size: 14px;
+    padding: 15px 0;
+    border: solid 1px rgb(0, 0, 0);
+    color: black;
+
+}
+.ui-menu .ui-menu-item
+{
+    margin: none;
+    padding-left: 15px;
+    padding-right:10px;
+}
+.ui-menu .ui-menu-item:hover{
+    background-color: #828fbb;
+}

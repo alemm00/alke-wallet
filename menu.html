@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="menu.js" defer></script>
+    <title>Menú principal</title>
+</head>
+<body>
+    <main>
+        <div class="container barraNav">
+            <div class="row">
+                <div class="col-sm-12 text-center">
+                    <nav class="navbar navbar-expand-lg bg-light navbar-dark">
+                        <div class="container-fluid">
+                            <a class="navbar-brand" href="#">
+                                <svg width="30" height="24" class="d-inline-block align-text-top"viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path fill-rule="evenodd" clip-rule="evenodd" d="M6.42436 0H9.57565L14.995 16H11.8276L10.8115 13H5.18855L4.17242 16H1.005L6.42436 0ZM6.20468 10H9.79533L8 4.69952L6.20468 10Z" fill="#000080"></path> </g></svg>
+                                lkeWallet
+                            </a>
+                            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarNav">
+                                <ul class="navbar-nav">
+                                    <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="#">Menú</a>
+                                    </li>
+                                    <li class="nav-item">
+                                    <a class="nav-link" href="#" onclick="redirigir('deposit')">Depositar</a>
+                                    </li>
+                                    <li class="nav-item">
+                                    <a class="nav-link" href="#" onclick="redirigir('sendMoney')">Transferencias</a>
+                                    </li>
+                                    <li class="nav-item">
+                                    <a class="nav-link" href="#" onclick="redirigir('transactions')">Historial de transacciones</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mainMenu">
+            <div class="row">
+                <div class="col-sm-12 text-end">
+                    <button type="button" class="btn btn-secundario" onclick="logout()">Cerrar sesión</button>
+                </div>
+                <div class="col-sm-12 text-center">
+                    <h4>Dinero en cuenta: </h4>
+                    <h2 id="montoTotal">0</h2>
+                    <h3>Últimos movimientos</h3>
+                </div>
+            </div>
+        </div>
+        <div class="container tablaMenu">
+            <div class="row">
+                <div class="col-sm-12 text-center table-responsive">
+                    <table class="table table-light table-hover table-striped table-bordered">
+                        <thead class="table-info">
+                            <tr>
+                                <th>Fecha</th>
+                                <th>Nombre</th>
+                                <th>Monto</th>
+                            </tr>
+                        </thead>
+                        <tbody class="table-group-divider" id="tablaMenu">
+                            
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
